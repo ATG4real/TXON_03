@@ -106,25 +106,7 @@ Take a deliberately messy retail (Superstore-style) sales file and turn it into 
 4. **Tables, Bookcases and Supplies lose money.** These are the first places to review pricing and discounts.
 5. **Sales peak at the end of the year.** Plan stock and promotions around September to December.
 
-## Repository structure
 
-```
-TXON_03/
-├── EDA_Retail_Sales.ipynb          # Main notebook (inspect, clean, calculate, visualise)
-├── README.md                       # This file
-├── data/
-│   └── Retail_Sales_Raw_MESSY.csv  # Raw, messy dataset
-├── images/                         # The six charts as image files
-└── notebook_screenshots/           # Screenshots of each notebook section
-```
-
-## How to run it
-
-```bash
-git clone https://github.com/<your-username>/TXON_03.git
-cd TXON_03
-pip install pandas numpy matplotlib seaborn jupyter
-jupyter notebook EDA_Retail_Sales.ipynb
 ```
 
 The notebook reads `data/Retail_Sales_Raw_MESSY.csv`, so keep the folder structure as shown.
