@@ -20,7 +20,7 @@ Take a deliberately messy retail (Superstore-style) sales file and turn it into 
 
 ## Dataset
 
-[`data/Retail_Sales_Raw_MESSY.csv`](data/Retail_Sales_Raw_MESSY.csv) holds one row per product line sold between **2015 and 2018**: order and ship dates, customer, location, product category, quantity, sales and profit. It has **3,060 rows and 20 columns**.
+[`data/Retail_Sales_Raw_MESSY.csv`](https://Data/Retail_Sales_Raw_MESSY.csv) holds one row per product line sold between **2015 and 2018**: order and ship dates, customer, location, product category, quantity, sales and profit. It has **3,060 rows and 20 columns**.
 
 ## 1. Inspect: problems found
 
