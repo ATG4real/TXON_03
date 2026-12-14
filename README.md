@@ -59,7 +59,7 @@ Take a deliberately messy retail (Superstore-style) sales file and turn it into 
 ## 4. Charts and key insights
 
 ### Chart 1: Sales and profit by category
-![Sales and profit by category](Images/01 bar sales profit by category.jpeg)
+![Sales and profit by category]([Images/01 bar sales profit by category.jpeg](https://github.com/ATG4real/TXON_03/blob/213976b65a34ffb18d3dcfc1c3fff7aeb95387dc/Images/01%20bar%20sales%20profit%20by%20category.jpeg))
 
 - **Technology** leads in both sales ($325,984) and profit ($59,024).
 - **Furniture** is the second-biggest seller ($247,276) but earns only $11,527 profit.
