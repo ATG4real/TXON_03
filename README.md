@@ -107,10 +107,4 @@ Take a deliberately messy retail (Superstore-style) sales file and turn it into 
 5. **Sales peak at the end of the year.** Plan stock and promotions around September to December.
 
 
-```
 
-The notebook reads `data/Retail_Sales_Raw_MESSY.csv`, so keep the folder structure as shown.
-
----
-
-*Submitted as Week 3 of the TXON Data Analyst Internship.*
