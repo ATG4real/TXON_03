@@ -59,40 +59,40 @@ Take a deliberately messy retail (Superstore-style) sales file and turn it into 
 ## 4. Charts and key insights
 
 ### Chart 1: Sales and profit by category
-![Sales and profit by category]([Images/01 bar sales profit by category.jpeg](https://github.com/ATG4real/TXON_03/blob/213976b65a34ffb18d3dcfc1c3fff7aeb95387dc/Images/01%20bar%20sales%20profit%20by%20category.jpeg))
+[Sales and profit by category] ([Images/01 bar sales profit by category.jpeg](https://github.com/ATG4real/TXON_03/blob/213976b65a34ffb18d3dcfc1c3fff7aeb95387dc/Images/01%20bar%20sales%20profit%20by%20category.jpeg))
 
 - **Technology** leads in both sales ($325,984) and profit ($59,024).
 - **Furniture** is the second-biggest seller ($247,276) but earns only $11,527 profit.
 - **Office Supplies** sells the least ($221,806) yet makes about three times Furniture's profit ($33,762).
 
 ### Chart 2: Profit margin by sub-category
-![Profit margin by sub-category](images/02_bar_profit_margin_by_subcategory.png)
+![Profit margin by sub-category]([images/02_bar_profit_margin_by_subcategory.png](https://github.com/ATG4real/TXON_03/blob/ffd4e202bd44b6508ac05e0d594bc81c1689c963/Images/02%20bar%20profit%20margin%20by%20subcategory.jpeg))
 
 - Three sub-categories lose money: **Supplies (-7.6%)**, **Tables (-5.9%)** and **Bookcases (-0.3%)**.
 - The most profitable lines are small, simple items: **Paper (35.0%)**, **Labels (32.3%)** and **Envelopes (28.6%)**.
 - Fixing pricing or discounts on Tables and Bookcases is the quickest way to lift overall profit.
 
 ### Chart 3: Monthly sales trend, 2015 to 2018
-![Monthly sales trend](images/03_line_monthly_sales_trend.png)
+![Monthly sales trend]([images/03_line_monthly_sales_trend.png](https://github.com/ATG4real/TXON_03/blob/ffd4e202bd44b6508ac05e0d594bc81c1689c963/Images/03%20line%20monthly%20sales%20trend.jpeg))
 
 - Sales peak between **September and December** every year, with November the strongest month.
 - **2018 was the best year**, up about 33% on the previous year.
 
 ### Chart 4: Distribution of sales and profit ratio
-![Histograms of sales and profit ratio](images/04_histograms_sales_and_profit_ratio.png)
+![Histograms of sales and profit ratio]([images/04_histograms_sales_and_profit_ratio.png](https://github.com/ATG4real/TXON_03/blob/ffd4e202bd44b6508ac05e0d594bc81c1689c963/Images/04%20histogram%20sales%20and%20profit%20ratio.jpeg))
 
 - Sales per order line are heavily skewed: the **median is $58** but the **mean is $266**, because a few very large orders pull the average up.
 - Profit ratio is bell-shaped, centred around a **median of 18.8%**, with a tail of loss-making lines below 0%.
 
 ### Chart 5: Profit ratio by category (box plot)
-![Box plot of profit ratio by category](images/05_box_profit_ratio_by_category.png)
+![Box plot of profit ratio by category]([images/05_box_profit_ratio_by_category.png](https://github.com/ATG4real/TXON_03/blob/ffd4e202bd44b6508ac05e0d594bc81c1689c963/Images/05%20%20box%20profit%20ratio%20by%20category.jpeg))
 
 - **Furniture** has the lowest typical profit ratio and the widest spread into losses.
 - **Technology** is the most consistent category.
 - **Office Supplies** has the highest typical ratio, but also the most extreme outliers.
 
 ### Chart 6: Profit margin by region and category (heatmap)
-![Heatmap of margin by region and category](images/06_heatmap_margin_region_category.png)
+[Heatmap of margin by region and category]([images/06_heatmap_margin_region_category.png](https://github.com/ATG4real/TXON_03/blob/ffd4e202bd44b6508ac05e0d594bc81c1689c963/Images/06%20heatmap%20margin%20region%20category.jpeg))
 
 - **Furniture is weak in every region** (3.8% to 5.8%).
 - The **East** has the lowest margins for Technology (14.2%) and Office Supplies (12.7%).
