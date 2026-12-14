@@ -66,7 +66,7 @@ Take a deliberately messy retail (Superstore-style) sales file and turn it into 
 - **Office Supplies** sells the least ($221,806) yet makes about three times Furniture's profit ($33,762).
 
 ### Chart 2: Profit margin by sub-category
-![Profit margin by sub-category](](https://github.com/ATG4real/TXON_03/blob/9d6fcbd39b65d8640172c87de586905da79261a4/Images/02%20bar%20profit%20margin%20by%20subcategory.jpeg)))
+![Profit margin by sub-category] ({([Images/02 bar profit margin by subcategory.jpeg](https://github.com/ATG4real/TXON_03/blob/9d6fcbd39b65d8640172c87de586905da79261a4/Images/02%20bar%20profit%20margin%20by%20subcategory.jpeg))
 
 - Three sub-categories lose money: **Supplies (-7.6%)**, **Tables (-5.9%)** and **Bookcases (-0.3%)**.
 - The most profitable lines are small, simple items: **Paper (35.0%)**, **Labels (32.3%)** and **Envelopes (28.6%)**.
