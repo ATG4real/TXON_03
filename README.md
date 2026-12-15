@@ -106,5 +106,5 @@ Take a deliberately messy retail (Superstore-style) sales file and turn it into 
 4. **Tables, Bookcases and Supplies lose money.** These are the first places to review pricing and discounts.
 5. **Sales peak at the end of the year.** Plan stock and promotions around September to December.
 
-
+Linkedin Video: https://lnkd.in/p/eC7pCFfZ
 
